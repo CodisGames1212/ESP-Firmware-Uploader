@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ESP Firmware Uploader</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Local esptool-js library -->
+    <script src="esptool/bundle.js"></script>
+</head>
+<body>
+    <div class="overlay"></div>
+    <div class="container">
+        <h1 class="neon-text">ESP FIRMWARE UPLOADER</h1>
+        
+        <div class="card">
+            <div class="input-group">
+                <label>CHIP</label>
+                <select id="chipSelect">
+                    <option value="esp32">ESP32</option>
+                    <option value="esp32s3">ESP32-S3</option>
+                    <option value="esp32c3">ESP32-C3</option>
+                    <option value="esp8266">ESP8266</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label>PORT</label>
+                <select id="portDisplay">
+                    <option>Select Device...</option>
+                </select>
+            </div>
+
+            <button id="flashBtn" class="flash-button">FLASH</button>
+            <div id="status" class="status-text">SYSTEM READY...</div>
+        </div>
+    </div>
+
+    <div class="footer-copyright">
+        &copy; CodisGames 2026 | All Rights Reserved
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
